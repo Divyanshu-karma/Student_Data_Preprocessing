@@ -24,10 +24,9 @@ The project demonstrates:
 
 ```
 Pandas-Student-Data-Analysis/
-│
 ├── dataset.csv
-├── exp1.py
-├── exp2.py
+├── student_analysis.py
+├── data_preprocessing.py
 ├── README.md
 ├── LICENSE
 └── .gitignore
@@ -35,7 +34,7 @@ Pandas-Student-Data-Analysis/
 
 ---
 
-# 🧪 Experiment 1 – Student Performance Analysis
+# 🧪 Student Performance Analysis
 
 ### Features
 
@@ -59,7 +58,7 @@ Pandas-Student-Data-Analysis/
 
 ---
 
-# 🧪 Experiment 2 – Data Preprocessing
+# 🧪 Data Preprocessing
 
 ### Interpolation / Missing Value Handling
 
@@ -127,23 +126,23 @@ cd Pandas-Student-Data-Analysis
 pip install pandas numpy matplotlib scipy
 ```
 
-### Run Experiment 1
+### Run Student Performance Analysis
 
 ```bash
-python exp1.py
+python student_analysis.py
 ```
 
-### Run Experiment 2
+### Run Data Preprocessing
 
 ```bash
-python exp2.py
+python data_preprocessing.py
 ```
 
 ---
 
 # 📈 Output
 
-### Experiment 1
+### Student Performance Analysis
 
 The program performs:
 
@@ -158,7 +157,7 @@ The program performs:
 - Interactive Menu System
 - Graphical Visualization
 
-### Experiment 2
+### Data Preprocessing
 
 The program performs:
 
