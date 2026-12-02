@@ -45,7 +45,7 @@ The student analysis module provides an interactive menu-driven system for analy
 ### Analysis Features
 
 - Display Dataset Information
-- Check Missing Values
+- Check Missing Values(like test score)
 - Statistical Summary
 - Display Top 5 Students
 - Grade-wise Student Count
